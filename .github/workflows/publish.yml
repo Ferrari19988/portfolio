@@ -1,0 +1,56 @@
+# Publicação do GitHub Pages — SOMENTE MANUAL (workflow_dispatch).
+# Dispara só quando a pessoa responsável escolher "Run workflow" no GitHub,
+# após criar o repositório em Ferrari19988 e validar o conteúdo.
+# O deploy só acontece se os testes passarem (needs em cadeia).
+# Ações pinadas por SHA (commit apontado pela tag, confirmado na API pública
+# api.github.com/repos/actions/*/commits/<tag> em 2026-12-30) + tag de referência.
+# Nenhum secret customizado é usado: o Pages usa autenticação OIDC nativa.
+name: Publicar site (manual)
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22  # mesma versão em que os testes foram executados
+      - name: Testes Node (gate da publicação)
+        run: node --test tests/*.test.js
+
+  build:
+    needs: testes
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Montar site (apenas arquivos públicos, sem docs internas de operação)
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -r assets _site/assets
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
