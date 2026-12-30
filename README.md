@@ -1,6 +1,6 @@
 # João Pedro Ferrari · Portfólio estático
 
-[Abrir o portfólio](https://ferrari19988.github.io/portfolio/) · [English](https://ferrari19988.github.io/portfolio-en/)
+[Abrir o portfólio](https://ferrari19988.github.io/portfolio/) · [English](https://ferrari19988.github.io/portfolio-en/) · [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pedro-ferrari/)
 
 O catálogo reúne 57 projetos em oito áreas. Filtre por área e tecnologia, abra os detalhes da contribuição e use o número de cada ficha para compartilhar o link. A troca de idioma preserva o projeto ou a demonstração aberta. Versões relacionadas aparecem juntas, com nomes de clientes e endereços privados omitidos.
 
@@ -33,7 +33,7 @@ Não há etapa de build ou instalação. Requisito: qualquer navegador atual.
 ```bash
 node --test tests/*.test.js   # Node 18+; zero dependências
 ```
-Cobertura: totais e reconciliação da DRE, saldo e acumulado do fluxo, filtros, transições com guardas, reset em memória, e checagem estática (CSP sem `unsafe-inline`, sem scripts/estilos/atributos inline, sem `fetch`/`eval`, sem URLs externas, sem campos de texto livre, workflows corretos, link externo só para `https://github.com/Ferrari19988`).
+Cobertura: totais e reconciliação da DRE, saldo e acumulado do fluxo, filtros, transições com guardas, reset em memória, e checagem estática (CSP sem `unsafe-inline`, sem scripts/estilos/atributos inline, sem `fetch`/`eval`, sem recursos externos, sem campos de texto livre, workflows corretos, links externos restritos a GitHub e LinkedIn).
 
 Smoke de navegador (desktop/mobile, teclado, overflow, margem, reset): roteiro reproduzível em [`dev-tests/README.md`](dev-tests/README.md) — **somente desenvolvimento**, fora do CI (o CI roda apenas os testes sem dependências). O roteiro completo inclui instalar o Chromium antes de rodar: `cd dev-tests && npm install && npx playwright install chromium --with-deps && npm run smoke` (com o site servido em `http://localhost:8000`).
 
@@ -64,7 +64,7 @@ docs/                       ADR-001 e PUBLISHING
 - Nada de WhatsApp, ERP, Supabase, backend, login, anexos, uploads, PII, analytics ou campos de texto livre.
 - Nenhum dado persiste: recarregar a página restaura o estado inicial.
 - Não há simulação de segurança/login — a página não representa um sistema autenticado.
-- Conteúdo público usa apenas a identidade "João Pedro Ferrari" e o link `https://github.com/Ferrari19988`; sem e-mail corporativo, organizações, clientes ou dados de terceiros.
+- Conteúdo público usa apenas a identidade "João Pedro Ferrari" e os perfis públicos do GitHub e LinkedIn, sem e-mail corporativo, organizações, clientes ou dados de terceiros.
 - Valores, cenários e unidades são fictícios e rotulados como sintéticos; não há métricas de impacto reais.
 - Acessibilidade: padrão mínimo implementado (semântica, foco visível, navegação por teclado, quadros roláveis rotulados). **Não houve auditoria de acessibilidade.**
 - As demonstrações são independentes e usam dados sintéticos; elas não representam sistemas de produção e **não comprovam autoria dos projetos de origem**. Não há alegação de auditoria de direitos sobre qualquer material.
