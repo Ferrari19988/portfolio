@@ -4,66 +4,53 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ferrari · Automação, software e IA aplicada</title>
-  <meta name="description" content="Explore 57 projetos de software. Confira um pedido, planeje um inventário, compare margens e simule o retorno de uma automação.">
+  <meta name="description" content="Explore Desk e Messaging em demonstrações interativas de atendimento, CRM e campanhas. Veja os 57 projetos de software de Ferrari.">
   <meta property="og:title" content="Ferrari · Automação, software e IA aplicada">
-  <meta property="og:description" content="Explore 57 projetos de software. Confira um pedido, planeje um inventário, compare margens e simule o retorno de uma automação.">
+  <meta property="og:description" content="Experimente o Desk e o Messaging e conheça 57 projetos de software, IA e automação.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/products.css">
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="topo">
     <div class="topo-interno">
-      <div class="identity"><span class="monogram" aria-hidden="true">F</span> Ferrari <span class="identity-sub">Portfólio de software</span></div>
+      <a class="identity" href="#home"><span class="monogram" aria-hidden="true">F</span> Ferrari <span class="identity-sub">Portfólio de software</span></a>
       <div class="top-links">
-        <a class="profile" href="https://github.com/Ferrari19988" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="#catalog">Projetos</a>
+        <a href="#roi">ROI</a>
+        <a href="#about">Sobre</a>
         <a class="brief" href="assets/Ferrari-PT.pdf" download>Resumo PDF ↓</a>
         <a id="language" href="../portfolio-en/" hreflang="en" lang="en">English <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </header>
 
-  <nav class="abas" role="tablist" aria-label="Seções do portfólio">
-    <button type="button" class="aba" id="aba-projects" role="tab" aria-selected="true" aria-controls="painel-projects">Projetos</button>
-    <button type="button" class="aba" id="aba-inventario" role="tab" aria-selected="false" aria-controls="painel-inventario">Inventário operacional</button>
-    <button type="button" class="aba" id="aba-financeiro" role="tab" aria-selected="false" aria-controls="painel-financeiro">Gestão financeira</button>
-    <button type="button" class="aba" id="aba-sobre" role="tab" aria-selected="false" aria-controls="painel-sobre">Sobre</button>
-  </nav>
 
   <main id="conteudo" class="conteudo">
-    <section id="painel-projects" role="tabpanel" aria-labelledby="aba-projects" tabindex="0">
-      <div class="catalog-hero">
-        <div class="hero-copy">
-          <div class="eyebrow">57 projetos <span>/</span> 8 áreas</div>
-          <h1>Automação e IA para operações</h1>
-          <p>Desenvolvo software para equipes que precisam conferir pedidos, planejar estoques e fechar as contas. Meu trabalho vai da integração com o ERP às regras que determinam quando uma pessoa precisa decidir.</p>
-          <div class="stack">Python &nbsp; / &nbsp; TypeScript &nbsp; / &nbsp; PostgreSQL</div>
-          <div class="hero-links"><a class="primary" href="#roi">Simular ROI ↗</a><a href="#catalog">Ver os 57 projetos ↓</a></div>
-        </div>
-        <div id="pack" data-match="false">
-          <div class="pack-title"><span>Piloto de IA · <a href="#p03">#03</a></span><span>Dados fictícios</span></div>
-          <h2>Você aprovaria este pedido?</h2>
-          <p>O pedido indica 12 pares por pacote. A ficha original indica 3 pares no tamanho 37. Confira a leitura antes de enviar ao ERP.</p>
-          <div id="sizes" role="group" aria-label="Pares por tamanho"><div><small>34</small><b>1</b></div><div><small>35</small><b>2</b></div><div><small>36</small><b>3</b></div><div><small>37</small><b id="sizeCount">2</b></div><div><small>38</small><b>2</b></div><div><small>39</small><b>1</b></div></div>
-          <div class="verdict" role="status"><strong><span id="observed">11</span> / 12</strong><span id="decision"></span></div>
-          <button type="button" id="correct">Corrigir para 3 pares</button>
+    <section id="painel-projects">
+      <div class="intro">
+        <div><div class="kicker">57 projetos <span>/</span> 8 áreas</div>
+        <h1>Software para atendimento e vendas</h1></div>
+        <div><p>Desenvolvo automações que conectam IA, CRM e operações. Experimente dois fluxos do meu trabalho com dados fictícios.</p>
+          <div class="tech-line">Python &nbsp; / &nbsp; TypeScript &nbsp; / &nbsp; PostgreSQL</div>
         </div>
       </div>
-      <div class="proofs">
-        <article>
-          <div class="case-meta">Inventário · demonstração <a href="#p01">#01</a></div>
-          <h2>350 itens em 32 horas de trabalho</h2>
-          <p>Modelei a carga por bloco e dia. Na simulação, seis solicitações ocupam o equivalente a dois dias de uma dupla com turnos de 8 horas. Teste o que acontece quando a carga excede a capacidade.</p>
-          <button type="button" data-go="inventario">Planejar uma contagem →</button>
-        </article>
-        <article>
-          <div class="case-meta">Finanças · demonstração <a href="#p02">#02</a></div>
-          <h2>Margem operacional de 8,1% ou 15,8%?</h2>
-          <p>Integrei a navegação entre os relatórios de resultado e caixa. Compare dois cenários fictícios e investigue como a receita líquida, os custos e as despesas explicam a diferença de R$ 36.300 no resultado operacional.</p>
-          <button type="button" data-go="financeiro">Comparar os cenários →</button>
-        </article>
+      <div class="showcases">
+        <a class="showcase desk" href="#desk">
+          <div class="mock" aria-hidden="true"><div class="mini-app"><div class="window-top"><strong>Caixa de entrada <em>4</em></strong><span>● &nbsp;Demo</span></div>
+            <div class="window-content"><div class="tiny-queue"><div><i>L</i><b>Lia<small>Cobrança em dobro</small></b><span>WhatsApp</span></div><div><i>T</i><b>Tom<small>Segunda via da nota</small></b><span>Email</span></div><div><i>E</i><b>Eva<small>Cancelar assinatura</small></b><span>Chat</span></div></div>
+            <div class="tiny-thread"><strong>Lia</strong><span>Paguei duas vezes?</span><small>Sugestão de IA</small><b>Encaminhar ao financeiro ↗</b></div></div></div></div>
+          <div class="product-copy"><h2><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v4a4 4 0 0 1-4 4h-4M3 12h4v6H5a2 2 0 0 1-2-2zM21 12h-4v5h4M11 20h2"/></svg></i>Desk</h2><p>Assuma a fila de atendimento. Revise a sugestão da IA e acompanhe a resolução no primeiro contato.</p><span>Abrir demo <b aria-hidden="true">→</b></span></div>
+        </a>
+        <a class="showcase messaging" href="#messaging">
+          <div class="mock" aria-hidden="true"><div class="mini-app"><div class="window-top"><strong>Campanha · WhatsApp</strong><span>● &nbsp;Rascunho</span></div>
+            <div class="window-content"><div class="tiny-audience"><b>Público do CRM</b><div class="ring"><strong>5<small> / 9</small></strong></div><span>Contatos elegíveis</span></div>
+            <div class="tiny-message"><strong>Prévia</strong><span>Olá, Ana! Quer participar da nossa oficina gratuita na quinta?</span><small>4 registros excluídos</small></div></div></div></div>
+          <div class="product-copy"><h2><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 18-7-6 18-4-7zM11 14 21 3"/></svg></i>Messaging</h2><p>Monte uma campanha de WhatsApp. Escolha o público do CRM e confira quem pode receber a mensagem.</p><span>Abrir demo <b aria-hidden="true">→</b></span></div>
+        </a>
       </div>
       <details id="roi">
         <summary><span>Quanto vale automatizar uma tarefa?</span><span>Simulador de ROI</span></summary>
@@ -113,6 +100,7 @@
           <p>Como distribuir contagens entre equipes sem exceder a capacidade diária? O painel organiza blocos de trabalho, sinaliza sobrecarga e acompanha as etapas de cada solicitação.</p>
           <p class="measure"><span>Como medir</span>Horas de trabalho acima da capacidade por dia</p>
           <div class="tags"><span>JavaScript</span><span>PostgreSQL</span><span>TypeScript</span></div>
+          <a class="project-demo" href="#inventory">Demo · Planejar uma contagem →</a>
           <details><summary>Contribuição</summary><p>Planejamento por bloco, alertas de dimensionamento e preparação do banco para implantação.</p></details>
         </article>
         <article class="project" id="p02" data-area="finance" data-tech="HTML,Python">
@@ -121,6 +109,7 @@
           <p>A equipe pode descer dos totais da demonstração de resultados até as linhas de cada unidade e comparar o efeito no caixa.</p>
           <p class="measure"><span>Como medir</span>Horas para fechar e conciliar cada unidade</p>
           <div class="tags"><span>HTML</span><span>Python</span></div>
+          <a class="project-demo" href="#finance">Demo · Comparar cenários →</a>
           <details><summary>Contribuição</summary><p>Navegação entre visões financeiras, acesso direto aos relatórios e configuração da publicação.</p></details>
         </article>
         <article class="project" id="p03" data-area="ai" data-tech="Python,JavaScript,PostgreSQL">
@@ -129,6 +118,7 @@
           <p>Pedidos de calçados chegam por e-mail. A central exibe o PDF ao lado dos campos extraídos e confere a quantidade por tamanho antes da aprovação.</p>
           <p class="measure"><span>Como medir</span>Minutos de conferência por pedido aprovado</p>
           <div class="tags"><span>Python</span><span>JavaScript</span><span>PostgreSQL</span></div>
+          <a class="project-demo" href="#order">Demo · Conferir um pedido →</a>
           <details><summary>Contribuição</summary><p>Integrei a leitura de PDF, XLSX e CSV à validação das grades e à aprovação humana antes do envio ao ERP. O piloto passou em 47 testes de aplicação e 11 de API com dados de teste.</p></details>
         </article>
         <article class="project" id="p04" data-area="operations" data-tech="Python,JavaScript,HTML">
@@ -329,6 +319,7 @@
           <p>A central encaminha solicitações ao agente adequado e permite analisar em quais situações é preciso escalar o atendimento para uma pessoa.</p>
           <p class="measure"><span>Como medir</span>Chamados encaminhados à equipe certa na primeira tentativa</p>
           <div class="tags"><span>Python</span><span>TypeScript</span></div>
+          <a class="project-demo" href="#desk">Demo · Desk →</a>
           <details><summary>Contribuição</summary><p>Regras para pedidos de cancelamento, configuração de especialistas e indicadores de atendimento.</p></details>
         </article>
         <article class="project" id="p29" data-area="support" data-tech="TypeScript,PostgreSQL">
@@ -337,6 +328,7 @@
           <p>A liderança acompanha conversas da equipe e verifica a evolução da resolução no primeiro contato ao longo do tempo.</p>
           <p class="measure"><span>Como medir</span>Taxa de resolução no primeiro contato</p>
           <div class="tags"><span>TypeScript</span><span>PostgreSQL</span></div>
+          <a class="project-demo" href="#desk">Demo · Desk →</a>
           <details><summary>Contribuição</summary><p>Gráfico de tendência de resolução, ajustes de configuração e sincronização entre edições do painel.</p></details>
         </article>
         <article class="project" id="p30" data-area="support" data-tech="TypeScript,PostgreSQL">
@@ -433,6 +425,7 @@
           <p>Atendimento e marketing organizam contatos, remetentes e campanhas de WhatsApp com informações sincronizadas com o CRM.</p>
           <p class="measure"><span>Como medir</span>Mensagens enviadas pela conta incorreta</p>
           <div class="tags"><span>TypeScript</span><span>PostgreSQL</span><span>Python</span></div>
+          <a class="project-demo" href="#messaging">Demo · Messaging →</a>
           <details><summary>Contribuição</summary><p>Seleção de remetentes, persistência do perfil após renovar a sessão e controles administrativos.</p></details>
         </article>
         <article class="project" id="p42" data-area="ai" data-tech="TypeScript,PostgreSQL">
@@ -457,6 +450,7 @@
           <p>A equipe seleciona destinatários por etiquetas, retoma rascunhos e exclui das campanhas quem pediu para sair.</p>
           <p class="measure"><span>Como medir</span>Envios após pedido de descadastro</p>
           <div class="tags"><span>TypeScript</span><span>PostgreSQL</span><span>Python</span></div>
+          <a class="project-demo" href="#messaging">Demo · Messaging →</a>
           <details><summary>Contribuição</summary><p>Importação transacional de contatos, filtros de público e tratamento de pedidos de descadastro.</p></details>
         </article>
         <article class="project" id="p45" data-area="ai" data-tech="TypeScript,PostgreSQL">
@@ -567,11 +561,85 @@
       <div class="more-wrap"><button type="button" id="more" hidden>Mostrar mais</button></div>
     </section>
 
+    <div id="demo-nav" hidden>
+      <a href="#home" id="returnDemo">← Voltar ao portfólio</a>
+      <span>Demo interativa · Dados fictícios</span>
+    </div>
+    <section id="demo-desk" class="demo-page desk" hidden>
+      <div class="demo-head"><div><h1>Desk</h1><p>Escolha um chamado, confira a sugestão e decida se quer aplicá-la. As respostas são simuladas.</p></div>
+        <button type="button" id="deskReset">Reiniciar demo</button></div>
+      <dl class="stats"><div><dt>Em aberto</dt><dd id="desk-open"></dd></div><div><dt>Resolvidos</dt><dd id="desk-resolved"></dd></div><div><dt>Encaminhados</dt><dd id="desk-routed"></dd></div><div><dt>Resolução no primeiro contato</dt><dd id="desk-rate"></dd></div></dl>
+      <div class="workspace">
+        <div class="pane inbox"><h2>Caixa de entrada</h2><div id="queue"></div></div>
+        <div class="pane thread">
+          <h2 id="caseName"></h2>
+          <p id="caseBody" class="bubble"></p>
+          <div class="recommend"><strong>✦ Triagem por IA</strong><p id="reason"></p></div>
+          <h3 id="replyLabel"></h3><p id="response"></p>
+          <p id="outcome" role="status"></p>
+          <div class="buttons">
+            <button class="cta" id="routeTicket" type="button"></button>
+            <button type="button" id="escalate" hidden>Pedir revisão humana</button>
+          </div>
+          <button class="cta" id="nextTicket" type="button" hidden>Próximo chamado →</button>
+        </div>
+      </div>
+      <div class="context">
+        <p><strong>Como medir</strong> Nesta simulação, a taxa divide as resoluções no primeiro contato pelo total de chamados tratados, incluindo os encaminhados.</p>
+        <p><strong>Minha contribuição</strong> Trabalhei nas regras de triagem, na configuração dos especialistas e nos indicadores de resolução. <a href="#p28">#28</a> · <a href="#p29">#29</a></p>
+      </div>
+    </section>
+    <section id="demo-messaging" class="demo-page messaging" hidden>
+      <div class="demo-head"><div><h1>Messaging</h1><p>Escolha uma campanha e revise o público antes de simular o envio. Nenhuma mensagem sai do navegador.</p></div>
+        <button type="button" id="messagingReset">Reiniciar demo</button></div>
+      <dl class="stats"><div><dt>Registros do CRM</dt><dd id="records"></dd></div><div><dt>Contatos elegíveis</dt><dd id="allowed"></dd></div><div><dt>Registros excluídos</dt><dd id="blocked"></dd></div></dl>
+      <div class="workspace">
+        <div class="pane audience-pane">
+          <h2>Público do CRM</h2>
+          <label>Segmento<select id="segment">
+            <option value="all">Todos os contatos</option><option value="clients">Clientes</option><option value="leads">Leads</option>
+          </select></label>
+          <div class="audience-scroll" tabindex="0" role="region" aria-label="Lista de contatos"><table>
+          <thead><tr><th>Contato</th><th>Situação</th></tr></thead><tbody id="audience"></tbody></table></div>
+        </div>
+        <div class="pane editor">
+          <h2>Campanha de WhatsApp</h2>
+          <div class="selectors">
+            <label>Remetente<select id="sender"><option>Equipe comercial</option><option>Relacionamento</option></select></label>
+            <label>Modelo de mensagem<select id="template"><option value="event">Convite para oficina</option><option value="catalog">Novo catálogo</option></select></label>
+          </div>
+          <h3>Prévia personalizada</h3>
+          <div class="preview"><div><strong id="fromAccount"></strong><p id="previewText"></p><small>Para sair da lista, responda SAIR.</small></div></div>
+          <p id="delivery" role="status"></p>
+          <div class="buttons">
+            <button type="button" class="cta" id="review">Revisar campanha</button>
+            <button type="button" class="cta" id="simulate" hidden>Simular envio</button>
+            <button type="button" id="edit" hidden>Editar</button>
+          </div>
+        </div>
+      </div>
+      <div class="context">
+        <p><strong>Regra de envio</strong> A prévia inclui uma mensagem por contato autorizado. Duplicatas, descadastros e registros sem consentimento ficam de fora.</p>
+        <p><strong>Minha contribuição</strong> Trabalhei na seleção de remetentes, nos filtros de público e no tratamento de descadastros. <a href="#p41">#41</a> · <a href="#p44">#44</a></p>
+      </div>
+    </section>
+    <section id="demo-order" class="demo-page" hidden>
+        <div id="pack" data-match="false">
+          <div class="pack-title"><span>Piloto de IA · <a href="#p03">#03</a></span><span>Dados fictícios</span></div>
+          <h2>Você aprovaria este pedido?</h2>
+          <p>O pedido indica 12 pares por pacote. A ficha original indica 3 pares no tamanho 37. Confira a leitura antes de enviar ao ERP.</p>
+          <div id="sizes" role="group" aria-label="Pares por tamanho"><div><small>34</small><b>1</b></div><div><small>35</small><b>2</b></div><div><small>36</small><b>3</b></div><div><small>37</small><b id="sizeCount">2</b></div><div><small>38</small><b>2</b></div><div><small>39</small><b>1</b></div></div>
+          <div class="verdict" role="status"><strong><span id="observed">11</span> / 12</strong><span id="decision"></span></div>
+          <button type="button" id="correct">Corrigir para 3 pares</button>
+        </div>
+
+      <div class="context"><p>A conferência por tamanho é uma das etapas do piloto de leitura de pedidos. Na aplicação, uma pessoa revisa a grade antes do envio ao ERP. <a href="#p03">#03</a></p><p><a href="#roi">Simular o ROI da conferência de pedidos →</a></p></div>
+    </section>
     <p class="aviso" role="note" hidden>Demonstrações independentes com dados sintéticos. Estes exemplos não são sistemas de produção nem cópias dos originais.</p>
 
-    <section id="painel-inventario" role="tabpanel" aria-labelledby="aba-inventario" tabindex="0" hidden>
+    <section id="painel-inventario" class="demo-page" hidden>
       <h2>Inventário operacional</h2>
-      <p class="descricao">Planejamento de solicitações fictícias: dimensionamento por bloco, checklists e transições de status com guardas. A trilha de eventos fica apenas em memória, nesta página.</p>
+      <p class="descricao">Planeje seis solicitações com 350 itens e 32 horas de trabalho. Confira se cada bloco cabe nas 16 horas diárias disponíveis e use os checklists para concluir as etapas.</p>
 
       <div class="barra-filtros">
         <label for="inv-bloco">Bloco</label>
@@ -594,9 +662,9 @@
       </div>
     </section>
 
-    <section id="painel-financeiro" role="tabpanel" aria-labelledby="aba-financeiro" tabindex="0" hidden>
+    <section id="painel-financeiro" class="demo-page" hidden>
       <h2>Gestão financeira</h2>
-      <p class="descricao">DRE simples hierárquica e fluxo de caixa de cenário e unidade fictícios, com reconciliação aritmética exibida junto dos totais.</p>
+      <p class="descricao">Compare as margens operacionais de 8,1% e 15,8% nos dois cenários fictícios. Explore a DRE para entender a diferença de R$ 36.300 no resultado operacional e confira o fluxo de caixa por unidade.</p>
 
       <div class="barra-filtros">
         <label for="fin-cenario">Cenário</label>
@@ -613,7 +681,7 @@
       </div>
     </section>
 
-    <section id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre" tabindex="0" hidden>
+    <section id="painel-sobre" class="demo-page" hidden>
       <h2>Sobre</h2>
       <p>Trabalho com software para operações, integrações e automação com IA. Nos projetos em equipe, cada ficha indica a parte em que atuei ou o escopo do trabalho coletivo. Os indicadores sugerem como avaliar cada entrega.</p>
       <p>As descrições preservam a identidade dos clientes. Os exemplos de inventário e finanças usam dados fictícios. O site funciona no navegador sem cadastro, rastreamento ou armazenamento de dados pessoais.</p>
@@ -623,7 +691,7 @@
 
   <footer class="rodape">
     <p>Ferrari · <a href="https://github.com/Ferrari19988" rel="noopener noreferrer">github.com/Ferrari19988</a></p>
-    <p class="rodape-nota">Versão 2.1.0 · Demos com dados sintéticos · Sem coleta de dados</p>
+    <p class="rodape-nota">Versão 2.2.0 · Demos com dados sintéticos · Sem coleta de dados</p>
   </footer>
 
   <script src="assets/js/fix-inventario.js"></script>
@@ -632,6 +700,7 @@
   <script src="assets/js/logica-financeiro.js"></script>
   <script src="assets/js/app.js"></script>
   <script src="assets/js/impact.js"></script>
+  <script src="assets/js/products.js"></script>
   <script src="assets/js/projects.js"></script>
 </body>
 </html>
