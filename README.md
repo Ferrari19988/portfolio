@@ -1,4 +1,4 @@
-# Ferrari · Portfólio estático
+# João Pedro Ferrari · Portfólio estático
 
 [Abrir o portfólio](https://ferrari19988.github.io/portfolio/) · [English](https://ferrari19988.github.io/portfolio-en/)
 
@@ -64,7 +64,7 @@ docs/                       ADR-001 e PUBLISHING
 - Nada de WhatsApp, ERP, Supabase, backend, login, anexos, uploads, PII, analytics ou campos de texto livre.
 - Nenhum dado persiste: recarregar a página restaura o estado inicial.
 - Não há simulação de segurança/login — a página não representa um sistema autenticado.
-- Conteúdo público usa apenas a identidade "Ferrari" e o link `https://github.com/Ferrari19988`; sem e-mail corporativo, organizações, clientes ou dados de terceiros.
+- Conteúdo público usa apenas a identidade "João Pedro Ferrari" e o link `https://github.com/Ferrari19988`; sem e-mail corporativo, organizações, clientes ou dados de terceiros.
 - Valores, cenários e unidades são fictícios e rotulados como sintéticos; não há métricas de impacto reais.
 - Acessibilidade: padrão mínimo implementado (semântica, foco visível, navegação por teclado, quadros roláveis rotulados). **Não houve auditoria de acessibilidade.**
 - As demonstrações são independentes e usam dados sintéticos; elas não representam sistemas de produção e **não comprovam autoria dos projetos de origem**. Não há alegação de auditoria de direitos sobre qualquer material.
