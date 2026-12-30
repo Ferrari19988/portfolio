@@ -108,7 +108,7 @@ test('aviso de dados sintéticos visível na página', () => {
   assert.ok(html.includes('dados sintéticos') || html.includes('Dados sintéticos'));
   assert.ok(!html.includes('do zero'), 'sem claim de autoria');
   const idx = fs.readFileSync(path.join(RAIZ, 'index.html'), 'utf8');
-  assert.ok(idx.includes('Versão 2.0.0'), 'versão 2.0.0 no rodapé');
+  assert.ok(idx.includes('Versão 2.1.0'), 'versão 2.1.0 no rodapé');
   assert.ok(html.includes('não são sistemas de produção nem cópias dos originais'));
 });
 

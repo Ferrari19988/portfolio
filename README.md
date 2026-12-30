@@ -6,6 +6,12 @@ O catálogo reúne 57 projetos em oito áreas. Filtre por área e tecnologia, ab
 
 As demonstrações de inventário e finanças usam dados sintéticos e são independentes dos sistemas de origem. O site é estático, sem dependências em tempo de execução ou coleta de dados.
 
+## Impacto dos projetos
+
+[Resumo de uma página](assets/Ferrari-PT.pdf) · [Simulador de ROI](https://ferrari19988.github.io/portfolio/#roi)
+
+Os 57 indicadores são sugestões de medição. A conferência de pedidos e as demonstrações de inventário e finanças usam dados fictícios. O simulador considera implantação e operação no primeiro ano e permite ajustar a parcela do tempo que se converte em redução de gastos. Os resultados são ilustrativos. A troca de idioma restaura as premissas de exemplo.
+
 ## O que há aqui
 - **Inventário operacional (demo 1):** solicitações fictícias, dimensionamento por bloco/dia versus capacidade, planejamento com checklists por bloco e transições de status com guardas (concluir exige checklist completo; iniciar exige carga dentro da capacidade). Trilha de eventos apenas em memória.
 - **Gestão financeira (demo 2):** DRE hierárquica (grupos, subgrupos e linhas; sem total-raiz, que somaria categorias heterogêneas) e fluxo de caixa mensal por unidade fictícia, com cenários alternativos, margem operacional em percentual e reconciliação aritmética exibida (totais recalculados das linhas, nunca digitados).
