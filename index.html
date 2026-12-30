@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ferrari · Portfólio</title>
+  <meta name="description" content="Portfólio estático com demonstrações independentes de dados sintéticos.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <p class="marca">Ferrari</p>
+    <p class="marca-sub">Portfólio · demonstrações independentes</p>
+  </header>
+
+  <nav class="abas" role="tablist" aria-label="Seções do portfólio">
+    <button type="button" class="aba" id="aba-inventario" role="tab" aria-selected="true" aria-controls="painel-inventario">Inventário operacional</button>
+    <button type="button" class="aba" id="aba-financeiro" role="tab" aria-selected="false" aria-controls="painel-financeiro">Gestão financeira</button>
+    <button type="button" class="aba" id="aba-sobre" role="tab" aria-selected="false" aria-controls="painel-sobre">Sobre</button>
+  </nav>
+
+  <main id="conteudo" class="conteudo">
+    <p class="aviso" role="note">
+      Demonstrações independentes com dados sintéticos; não são sistemas de produção nem cópias dos originais.
+      Participação e resultados dos projetos de origem serão detalhados após validação.
+    </p>
+
+    <section id="painel-inventario" role="tabpanel" aria-labelledby="aba-inventario" tabindex="0">
+      <h2>Inventário operacional</h2>
+      <p class="descricao">Planejamento de solicitações fictícias: dimensionamento por bloco, checklists e transições de status com guardas. A trilha de eventos fica apenas em memória, nesta página.</p>
+
+      <div class="barra-filtros">
+        <label for="inv-bloco">Bloco</label>
+        <select id="inv-bloco"></select>
+        <label for="inv-status">Status</label>
+        <select id="inv-status">
+          <option value="todos">Todos</option>
+          <option value="rascunho">Rascunho</option>
+          <option value="planejado">Planejado</option>
+          <option value="em_execucao">Em execução</option>
+          <option value="concluido">Concluído</option>
+        </select>
+        <button type="button" id="inv-reset" class="botao-secundario">Redefinir</button>
+      </div>
+
+      <div class="grade">
+        <div class="cartao" id="inv-dimensionamento" role="region" tabindex="0" aria-label="Dimensionamento por bloco"></div>
+        <div class="cartao" id="inv-solicitacoes" role="region" tabindex="0" aria-label="Solicitações e checklists"></div>
+        <div class="cartao" id="inv-eventos" aria-label="Trilha de eventos"></div>
+      </div>
+    </section>
+
+    <section id="painel-financeiro" role="tabpanel" aria-labelledby="aba-financeiro" tabindex="0" hidden>
+      <h2>Gestão financeira</h2>
+      <p class="descricao">DRE simples hierárquica e fluxo de caixa de cenário e unidade fictícios, com reconciliação aritmética exibida junto dos totais.</p>
+
+      <div class="barra-filtros">
+        <label for="fin-cenario">Cenário</label>
+        <select id="fin-cenario"></select>
+        <label for="fin-unidade">Unidade (fluxo de caixa)</label>
+        <select id="fin-unidade"></select>
+        <button type="button" id="fin-reset" class="botao-secundario">Redefinir</button>
+      </div>
+
+      <div class="grade">
+        <div class="cartao" id="fin-dre" role="region" tabindex="0" aria-label="Demonstração de resultado"></div>
+        <div class="cartao" id="fin-fluxo" role="region" tabindex="0" aria-label="Fluxo de caixa"></div>
+        <div class="cartao" id="fin-conciliacao" aria-label="Reconciliação"></div>
+      </div>
+    </section>
+
+    <section id="painel-sobre" role="tabpanel" aria-labelledby="aba-sobre" tabindex="0" hidden>
+      <h2>Sobre</h2>
+      <p>Este site é um portfólio estático em HTML, CSS e JavaScript sem dependências em tempo de execução, sem build e sem requisições externas.</p>
+      <p>As duas demonstrações são independentes e usam apenas dados sintéticos definidos em arquivos de fixture; elas não representam sistemas de produção e não comprovam autoria dos projetos de origem.</p>
+      <p>Não há login, backend, análise de acesso, armazenamento permanente ou coleta de dados: nenhum campo aceita texto livre e nenhum dado sai do navegador.</p>
+      <p>Código e publicação: <a href="https://github.com/Ferrari19988" rel="noopener noreferrer">github.com/Ferrari19988</a></p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Ferrari · <a href="https://github.com/Ferrari19988" rel="noopener noreferrer">github.com/Ferrari19988</a></p>
+    <p class="rodape-nota">Versão 1.0.2 · Dados exclusivamente sintéticos · Sem coleta de dados</p>
+  </footer>
+
+  <script src="assets/js/fix-inventario.js"></script>
+  <script src="assets/js/fix-financeiro.js"></script>
+  <script src="assets/js/logica-inventario.js"></script>
+  <script src="assets/js/logica-financeiro.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

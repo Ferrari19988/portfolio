@@ -1,0 +1,26 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Dependências e build (o site não usa nenhuma em runtime)
+node_modules/
+dist/
+
+# Segredos e ambiente — nunca versionar
+.env
+.env.*
+*.pem
+*.key
+
+# Playwright e artefatos de teste (somente dev)
+test-results/
+playwright-report/
+.playwright/
+
+# Pacotes gerados localmente
+*.zip
