@@ -6,9 +6,9 @@ O catálogo reúne 57 projetos em oito áreas. Filtre por área e tecnologia, ab
 
 As demonstrações de inventário e finanças usam dados sintéticos e são independentes dos sistemas de origem. O site é estático, sem dependências em tempo de execução ou coleta de dados.
 
-[Desk](https://ferrari19988.github.io/portfolio/#desk) · [Messaging](https://ferrari19988.github.io/portfolio/#messaging) · [Pedidos](https://ferrari19988.github.io/portfolio/#order) · [Inventário](https://ferrari19988.github.io/portfolio/#inventory) · [Finanças](https://ferrari19988.github.io/portfolio/#finance)
+[Desk](https://ferrari19988.github.io/portfolio/#desk) · [CRM jurídico](https://ferrari19988.github.io/portfolio/#crm) · [Kanban](https://ferrari19988.github.io/portfolio/#kanban) · [Messaging](https://ferrari19988.github.io/portfolio/#messaging) · [Pedidos](https://ferrari19988.github.io/portfolio/#order) · [Inventário](https://ferrari19988.github.io/portfolio/#inventory) · [Finanças](https://ferrari19988.github.io/portfolio/#finance)
 
-As demos do Desk e do Messaging simulam uma fila de atendimento e a revisão de uma campanha. Todos os dados são fictícios. As ações rodam no navegador, sem envio de mensagens.
+O Desk simula uma fila de atendimento e mede a resolução no primeiro contato. No CRM jurídico, mova uma proposta para Ganho e confira a mudança no painel financeiro. A demo do Messaging segue no catálogo. Os dados são fictícios, as ações ficam no navegador e nenhuma mensagem é enviada.
 
 ## Impacto dos projetos
 
