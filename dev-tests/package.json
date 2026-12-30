@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-smoke-dev",
+  "private": true,
+  "description": "Somente dev: smoke de navegador com Playwright. Não é dependência do site nem roda no CI.",
+  "scripts": {
+    "smoke": "node smoke-playwright.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
