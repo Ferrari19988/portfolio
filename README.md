@@ -6,6 +6,10 @@ O catálogo reúne 57 projetos em oito áreas. Filtre por área e tecnologia, ab
 
 As demonstrações de inventário e finanças usam dados sintéticos e são independentes dos sistemas de origem. O site é estático, sem dependências em tempo de execução ou coleta de dados.
 
+[Desk](https://ferrari19988.github.io/portfolio/#desk) · [Messaging](https://ferrari19988.github.io/portfolio/#messaging) · [Pedidos](https://ferrari19988.github.io/portfolio/#order) · [Inventário](https://ferrari19988.github.io/portfolio/#inventory) · [Finanças](https://ferrari19988.github.io/portfolio/#finance)
+
+As demos do Desk e do Messaging simulam uma fila de atendimento e a revisão de uma campanha. Todos os dados são fictícios. As ações rodam no navegador, sem envio de mensagens.
+
 ## Impacto dos projetos
 
 [Resumo de uma página](assets/Ferrari-PT.pdf) · [Simulador de ROI](https://ferrari19988.github.io/portfolio/#roi)
@@ -16,7 +20,7 @@ Os 57 indicadores são sugestões de medição. A conferência de pedidos e as d
 - **Inventário operacional (demo 1):** solicitações fictícias, dimensionamento por bloco/dia versus capacidade, planejamento com checklists por bloco e transições de status com guardas (concluir exige checklist completo; iniciar exige carga dentro da capacidade). Trilha de eventos apenas em memória.
 - **Gestão financeira (demo 2):** DRE hierárquica (grupos, subgrupos e linhas; sem total-raiz, que somaria categorias heterogêneas) e fluxo de caixa mensal por unidade fictícia, com cenários alternativos, margem operacional em percentual e reconciliação aritmética exibida (totais recalculados das linhas, nunca digitados).
 - Filtros por bloco/status (demo 1) e cenário/unidade (demo 2), com botão **Redefinir** que restaura a fixture em memória e limpa o histórico de eventos da demonstração afetada (preservando o da outra).
-- Navegação por abas com suporte a teclado (setas, Home, End; roving tabindex). Tabelas largas rolam dentro do próprio quadro, com sinal visual de rolagem e quadros focáveis — o documento não transborda em 390px ou 1280px.
+- Navegação por links com foco de teclado ao abrir e fechar uma demo. Tabelas largas rolam dentro do próprio quadro, com sinal visual de rolagem e quadros focáveis — o documento não transborda em 390px ou 1280px.
 
 ## Executar
 ```bash
@@ -43,7 +47,7 @@ Instruções completas e rollback em [`docs/PUBLISHING.md`](docs/PUBLISHING.md);
 
 ## Estrutura
 ```
-index.html                  página única com abas
+index.html                  página única com links para as demos
 assets/css/styles.css       estilo (sem framework)
 assets/js/fix-*.js          fixtures sintéticas
 assets/js/logica-*.js       lógica pura (testável em Node)
@@ -62,7 +66,7 @@ docs/                       ADR-001 e PUBLISHING
 - Não há simulação de segurança/login — a página não representa um sistema autenticado.
 - Conteúdo público usa apenas a identidade "Ferrari" e o link `https://github.com/Ferrari19988`; sem e-mail corporativo, organizações, clientes ou dados de terceiros.
 - Valores, cenários e unidades são fictícios e rotulados como sintéticos; não há métricas de impacto reais.
-- Acessibilidade: padrão mínimo implementado (semântica, foco visível, teclado na tablist, quadros roláveis rotulados). **Não houve auditoria de acessibilidade.**
+- Acessibilidade: padrão mínimo implementado (semântica, foco visível, navegação por teclado, quadros roláveis rotulados). **Não houve auditoria de acessibilidade.**
 - As demonstrações são independentes e usam dados sintéticos; elas não representam sistemas de produção e **não comprovam autoria dos projetos de origem**. Não há alegação de auditoria de direitos sobre qualquer material.
 - CSP via `<meta>`: vale registrar que a diretiva `frame-ancestors` **não tem efeito em `<meta>`** (proteção contra enquadramento exigiria cabeçalho HTTP, fora do alcance de hospedagem estática sem servidor próprio).
 - Licença: **a definir**; o pacote é distribuído sem LICENSE nesta versão. **A ausência de LICENSE não autoriza reutilização do código.**
