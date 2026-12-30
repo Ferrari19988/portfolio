@@ -108,6 +108,24 @@ test('aviso de dados sintéticos visível na página', () => {
   assert.ok(html.includes('dados sintéticos') || html.includes('Dados sintéticos'));
   assert.ok(!html.includes('do zero'), 'sem claim de autoria');
   const idx = fs.readFileSync(path.join(RAIZ, 'index.html'), 'utf8');
-  assert.ok(idx.includes('Versão 1.0.2'), 'versão 1.0.2 no rodapé');
+  assert.ok(idx.includes('Versão 2.0.0'), 'versão 2.0.0 no rodapé');
   assert.ok(html.includes('não são sistemas de produção nem cópias dos originais'));
+});
+
+test('Project catalog has matching stable links, filters and translated content', () => {
+  const cards = [...html.matchAll(/<article class="project" id="(p\d+)" data-area="([^"]+)" data-tech="([^"]+)">([\s\S]*?)<\/article>/g)];
+  assert.equal(cards.length, 57);
+  assert.equal(new Set(cards.map(c => c[2])).size, 8);
+  assert.equal(new Set(cards.map(c => c[4].match(/<h3>(.*?)<\/h3>/)[1])).size, cards.length);
+  cards.forEach(([, id, area, tech, body], i) => {
+    assert.equal(id, 'p' + String(i + 1).padStart(2, '0'));
+    assert.ok(html.includes('<option value="' + area + '">'));
+    tech.split(',').forEach(tag => assert.ok(html.includes('<option>' + tag + '</option>')));
+    assert.ok(body.includes('href="#' + id + '"'));
+    assert.match(body, /<details><summary>[^<]+<\/summary><p>[^<]+<\/p><\/details>/);
+  });
+  assert.ok(html.includes('id="language" href="../portfolio-en/"'));
+  assert.ok(html.includes('id="aba-projects" role="tab" aria-selected="true"'));
+  assert.equal((html.match(/aria-selected="true"/g) || []).length, 1);
+  assert.ok(!/\.innerHTML|insertAdjacentHTML|document\.write/.test(js));
 });

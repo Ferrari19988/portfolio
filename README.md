@@ -1,8 +1,10 @@
 # Ferrari · Portfólio estático
 
-Portfólio em HTML/CSS/JS vanilla, **sem build, sem dependências em runtime, sem backend, sem CDN e sem coleta de dados**. Contém duas demonstrações independentes com dados exclusivamente sintéticos.
+[Abrir o portfólio](https://ferrari19988.github.io/portfolio/) · [English](https://ferrari19988.github.io/portfolio-en/)
 
-> **Demonstrações independentes com dados sintéticos; não são sistemas de produção nem cópias dos originais. Participação e resultados dos projetos de origem serão detalhados após validação.**
+O catálogo reúne 57 projetos em oito áreas. Filtre por área e tecnologia, abra os detalhes da contribuição e use o número de cada ficha para compartilhar o link. A troca de idioma preserva o projeto ou a demonstração aberta. Versões relacionadas aparecem juntas, com nomes de clientes e endereços privados omitidos.
+
+As demonstrações de inventário e finanças usam dados sintéticos e são independentes dos sistemas de origem. O site é estático, sem dependências em tempo de execução ou coleta de dados.
 
 ## O que há aqui
 - **Inventário operacional (demo 1):** solicitações fictícias, dimensionamento por bloco/dia versus capacidade, planejamento com checklists por bloco e transições de status com guardas (concluir exige checklist completo; iniciar exige carga dentro da capacidade). Trilha de eventos apenas em memória.
@@ -60,4 +62,4 @@ docs/                       ADR-001 e PUBLISHING
 - Licença: **a definir**; o pacote é distribuído sem LICENSE nesta versão. **A ausência de LICENSE não autoriza reutilização do código.**
 
 ## Versão
-`1.0.2` — revisão final de apresentação, autoria e docs, aguardando revisão de segurança.
+2.0.0 acrescenta o catálogo bilíngue. Para testar os links de idioma localmente, sirva as duas pastas pelo diretório pai comum, com os nomes portfolio e portfolio-en.
